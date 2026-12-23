@@ -9,8 +9,6 @@ This repository is the public home for:
 - **Feature ideas** — Have an idea that would make creating Yoto icons easier?
 - **Questions & tips** — Need help getting an icon onto a Make Your Own card, or want to share tips?
 
-*(The app's source code lives in a separate private repository, so all user feedback and issues are tracked here.)*
-
 ## How to share feedback
 
-👉 **[Open a new issue](https://github.com/romulonf/pixel-craft-studio-community/issues/new)** and tell us what's on your mind — no technical background required.
+👉 **[Open a new issue](https://github.com/romulonf/pixel-craft-studio-community/issues/new?template=feedback.yml)** and tell us what's on your mind — no technical background required.
