@@ -1,0 +1,34 @@
+name: Feedback, Bug, or Idea
+description: Share a suggestion, ask a question, or report a problem with Pixel Craft Studio.
+title: ""
+labels: ["feedback"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve **Pixel Craft Studio**! No technical jargon needed — just tell us what happened or what you'd like to see.
+  - type: dropdown
+    id: category
+    attributes:
+      label: What is this about?
+      options:
+        - Feature idea or suggestion
+        - Something isn't working (bug)
+        - Question or help
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Tell us more
+      description: If something isn't working, let us know what you clicked and what happened. Screenshots are welcome too!
+      placeholder: Write your idea, question, or issue here...
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Phone or computer you're using (optional)
+      placeholder: e.g. iPhone Safari, Android Chrome, Windows Edge
+    validations:
+      required: false
